@@ -4,7 +4,6 @@
 
 ## Паттерны
 
-***
 
 * [Молот и повешенный](https://github.com/AlekasndrPertsev/hotteam/wiki/Молот-и-повешенный)
 * [Модель поглощения](https://github.com/AlekasndrPertsev/hotteam/wiki/Модель-поглощения)
